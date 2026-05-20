@@ -1,0 +1,21 @@
+/* 공유하기 버튼 내부 여백 및 텍스트 레이아웃 보정 */
+.comment-section .calc-btn {
+    display: inline-block;
+    margin-top: 10px;
+    width: auto;
+    padding: 6px 16px;
+    background: #1e202c;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.78rem;
+    transition: all 0.2s ease;
+}
+
+.comment-section .calc-btn:hover {
+    background: #ffffff;
+    color: #1a1c23;
+    box-shadow: 0 4px 10px rgba(255,255,255,0.2);
+}
